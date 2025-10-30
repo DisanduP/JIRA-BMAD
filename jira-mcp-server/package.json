@@ -1,0 +1,22 @@
+{
+    "name": "jira-mcp-server",
+    "version": "1.0.0",
+    "description": "MCP server for Jira integration with BMAD agents",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "node test-jira.js"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^0.4.0",
+        "axios": "^1.6.0"
+    },
+    "keywords": [
+        "mcp",
+        "jira",
+        "integration"
+    ],
+    "author": "",
+    "license": "MIT"
+}
